@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE-Premium E-Commerce</title>
+</head>
+<link rel="styleSheet" href="main.css">
+<body>
+    <!-- ── NAVBAR ── -->
+<nav>
+  <a href="#" class="nav-logo">LU<span>X</span>E</a>
+  <ul class="nav-links">
+    <li><a href="#categories">Collections</a></li>
+    <li><a href="#products">Shop</a></li>
+    <li><a href="#banner">New In</a></li>
+    <li><a href="#">About</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon" title="Search">🔍</button>
+    <button class="nav-icon" title="Wishlist">♡</button>
+    <button class="nav-icon" onclick="toggleCart()" title="Cart">
+      🛒<span class="cart-badge" id="cart-count">2</span>
+    </button>
+  </div>
+</nav>
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-tag">New Collection — Spring 2026</p>
+    <h1 class="hero-title">Crafted for<br>the <em>Refined</em><br>Soul</h1>
+    <p class="hero-desc">Discover pieces where artisanal excellence meets modern sensibility. Each product is curated for those who understand that true luxury lies in the details.</p>
+    <div class="hero-buttons">
+      <a href="#products" class="btn-primary">Shop Collection</a>
+      <a href="#categories" class="btn-outline">Explore All</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image">
+      <div class="hero-product-visual">
+        <div class="product-shape"></div>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <div class="big">500+</div>
+      <div class="small">Curated Products</div>
+    </div>
+  </div>
+</section>
+<!-- ── MARQUEE ── -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Free Shipping Over ₹999</span>
+    <span class="marquee-item">New Arrivals Every Week</span>
+    <span class="marquee-item">100% Authentic Products</span>
+    <span class="marquee-item">Easy Returns & Exchanges</span>
+    <span class="marquee-item">Premium Quality Assured</span>
+    <span class="marquee-item">Exclusive Member Benefits</span>
+    <span class="marquee-item">Free Shipping Over ₹999</span>
+    <span class="marquee-item">New Arrivals Every Week</span>
+    <span class="marquee-item">100% Authentic Products</span>
+    <span class="marquee-item">Easy Returns & Exchanges</span>
+    <span class="marquee-item">Premium Quality Assured</span>
+    <span class="marquee-item">Exclusive Member Benefits</span>
+  </div>
+</div>
+<!-- ── CATEGORIES ── -->
+<section class="categories" id="categories">
+  <div class="section-header">
+    <span class="section-tag">Browse by Category</span>
+    <h2 class="section-title">Shop by Collection</h2>
+  </div>
+  <div class="categories-grid">
+    <div class="cat-card">
+      <div class="cat-img cat-bg-1">👗</div>
+      <div class="cat-info"><span class="cat-name">Fashion</span><span class="cat-count">142 Products</span></div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-img cat-bg-2">💎</div>
+      <div class="cat-info"><span class="cat-name">Jewellery</span><span class="cat-count">86 Products</span></div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-img cat-bg-3">🏠</div>
+      <div class="cat-info"><span class="cat-name">Home Décor</span><span class="cat-count">198 Products</span></div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-img cat-bg-4">✨</div>
+      <div class="cat-info"><span class="cat-name">Beauty</span><span class="cat-count">74 Products</span></div>
+    </div>
+  </div>
+</section>
+<!-- ── PRODUCTS ── -->
+<section class="products" id="products">
+  <div class="section-header">
+    <span class="section-tag">Hand-Picked For You</span>
+    <h2 class="section-title">Featured Products</h2>
+  </div>
+  <div class="products-grid">
+
+    <div class="product-card" style="animation-delay:0.1s">
+      <div class="product-badge-new">New</div>
+      <div class="product-img-wrap"><div class="emoji">👜</div></div>
+      <div class="product-actions">
+        <button class="btn-add-cart" onclick="addToCart('Artisan Leather Bag', '₹4,299')">Add to Cart</button>
+        <button class="btn-wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Luxe Atelier</p>
+        <p class="product-name">Artisan Leather Bag</p>
+        <div class="product-rating">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="product-price">
+          <span class="price-current">₹4,299</span>
+          <span class="price-old">₹5,999</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" style="animation-delay:0.2s">
+      <div class="product-img-wrap"><div class="emoji">💍</div></div>
+      <div class="product-actions">
+        <button class="btn-add-cart" onclick="addToCart('Gold Hoop Earrings', '₹2,149')">Add to Cart</button>
+        <button class="btn-wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Mésure Fine</p>
+        <p class="product-name">Gold Hoop Earrings</p>
+        <div class="product-rating">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="opacity:0.3">★</span>
+        </div>
+        <div class="product-price">
+          <span class="price-current">₹2,149</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" style="animation-delay:0.3s">
+      <div class="product-badge-new">Sale</div>
+      <div class="product-img-wrap"><div class="emoji">🕯️</div></div>
+      <div class="product-actions">
+        <button class="btn-add-cart" onclick="addToCart('Amber Soy Candle', '₹899')">Add to Cart</button>
+        <button class="btn-wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Maison Douce</p>
+        <p class="product-name">Amber Soy Candle Set</p>
+        <div class="product-rating">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="product-price">
+          <span class="price-current">₹899</span>
+          <span class="price-old">₹1,299</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" style="animation-delay:0.1s">
+      <div class="product-img-wrap"><div class="emoji">🧴</div></div>
+      <div class="product-actions">
+        <button class="btn-add-cart" onclick="addToCart('Rose Serum', '₹3,499')">Add to Cart</button>
+        <button class="btn-wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Botanica Luxe</p>
+        <p class="product-name">Rose Glow Serum</p>
+        <div class="product-rating">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="product-price">
+          <span class="price-current">₹3,499</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" style="animation-delay:0.2s">
+      <div class="product-badge-new">New</div>
+      <div class="product-img-wrap"><div class="emoji">🧣</div></div>
+      <div class="product-actions">
+        <button class="btn-add-cart" onclick="addToCart('Cashmere Wrap', '₹5,799')">Add to Cart</button>
+        <button class="btn-wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Fil d'Or</p>
+        <p class="product-name">Cashmere Wrap Shawl</p>
+        <div class="product-rating">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="opacity:0.3">★</span>
+        </div>
+        <div class="product-price">
+          <span class="price-current">₹5,799</span>
+          <span class="price-old">₹7,200</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" style="animation-delay:0.3s">
+      <div class="product-img-wrap"><div class="emoji">🪴</div></div>
+      <div class="product-actions">
+        <button class="btn-add-cart" onclick="addToCart('Ceramic Planter', '₹1,599')">Add to Cart</button>
+        <button class="btn-wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Terra Studio</p>
+        <p class="product-name">Handmade Ceramic Planter</p>
+        <div class="product-rating">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="product-price">
+          <span class="price-current">₹1,599</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ── BANNER ── -->
+<div class="banner" id="banner">
+  <div class="banner-content">
+    <p class="banner-tag">Limited Edition</p>
+    <h2 class="banner-title">The Summer<br>Edit is Here</h2>
+    <p class="banner-desc">Exclusive pieces that capture the warmth of the season. Crafted in small batches, available only while stocks last.</p>
+    <a href="#products" class="btn-gold">Shop Now</a>
+  </div>
+  <div class="banner-visual">🌸</div>
+</div>
+
+<!-- ── FEATURES ── -->
+<section class="features">
+  <div class="features-grid">
+    <div class="feature-item">
+      <div class="feature-icon">🚚</div>
+      <h3 class="feature-title">Free Shipping</h3>
+      <p class="feature-desc">Complimentary delivery on all orders above ₹999 across India.</p>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">↩️</div>
+      <h3 class="feature-title">Easy Returns</h3>
+      <p class="feature-desc">Hassle-free 15-day return policy. No questions asked.</p>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">🔒</div>
+      <h3 class="feature-title">Secure Payment</h3>
+      <p class="feature-desc">SSL-encrypted checkout. All major cards & UPI accepted.</p>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">💬</div>
+      <h3 class="feature-title">Expert Support</h3>
+      <p class="feature-desc">Dedicated team available 7 days a week, 9AM–9PM IST.</p>
+    </div>
+  </div>
+</section>
+<!-- ── NEWSLETTER ── -->
+<section class="newsletter">
+  <span class="section-tag">Stay in the Loop</span>
+  <h2 class="newsletter-title">Join the Inner Circle</h2>
+  <p class="newsletter-desc">Get early access to new drops, exclusive offers, and curated style tips.</p>
+  <div class="newsletter-form">
+    <input type="email" class="newsletter-input" placeholder="Enter your email address">
+    <button class="btn-subscribe">Subscribe</button>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">LU<span style="color:var(--gold)">X</span>E</a>
+      <p class="footer-desc">Curating the finest in fashion, beauty, and home living. Thoughtfully sourced, beautifully delivered.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Jewellery</a></li>
+        <li><a href="#">Home Décor</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Size Guide</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Affiliate</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 LUXE. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#">𝕏</a>
+      <a href="#">in</a>
+      <a href="#">ig</a>
+      <a href="#">yt</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ── CART SIDEBAR ── -->
+<div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <span class="cart-title">Your Cart</span>
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div id="cart-items">
+    <div class="cart-item">
+      <div class="cart-item-img">👜</div>
+      <div class="cart-item-info">
+        <p class="cart-item-name">Artisan Leather Bag</p>
+        <p class="cart-item-price">₹4,299</p>
+      </div>
+    </div>
+    <div class="cart-item">
+      <div class="cart-item-img">🕯️</div>
+      <div class="cart-item-info">
+        <p class="cart-item-name">Amber Soy Candle Set</p>
+        <p class="cart-item-price">₹899</p>
+      </div>
+    </div>
+  </div>
+  <div class="cart-total">
+    <div class="total-row">
+      <span>Total</span>
+      <span id="cart-total-price">₹5,198</span>
+    </div>
+  </div>
+  <button class="btn-checkout">Proceed to Checkout</button>
+</div>
+
+<!-- ── JS FILE LINK ── -->
+<script src="script.js"></script>
+    
+</body>
+</html>
